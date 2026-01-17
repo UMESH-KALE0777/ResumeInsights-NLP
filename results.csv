@@ -1,0 +1,4 @@
+file,keywords,entities,polarity,subjectivity
+resume1.pdf,"John, Doe, Machine, Learning, Student, Skills, Python, NLP, Computer, Vision, Chatbots, Experience, Analysis, AI, Projects","John Doe
+Machine Learning Student
+Skills (PERSON), NLP (ORG), Computer Vision (ORG)",0.0,0.0
